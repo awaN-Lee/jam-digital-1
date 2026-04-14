@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+.jam {
+    font-size: 55px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+.tanggal {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+/* Karakter */
+.woody, .buzz {
+    position: absolute;
+    width: 120px;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.woody {
+    left: -130px;
+    top: 20px;
+}
+
+.buzz {
+    right: -130px;
+    bottom: 20px;
+}
+
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
